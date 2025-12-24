@@ -1,0 +1,19 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#dmGrad)" rx="12"/>
+  <!-- Marketing chart representation -->
+  <polyline points="50,350 150,280 250,200 350,150 450,100 550,80" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="50" cy="350" r="6" fill="#2563eb"/>
+  <circle cx="150" cy="280" r="6" fill="#2563eb"/>
+  <circle cx="250" cy="200" r="6" fill="#2563eb"/>
+  <circle cx="350" cy="150" r="6" fill="#2563eb"/>
+  <circle cx="450" cy="100" r="6" fill="#2563eb"/>
+  <circle cx="550" cy="80" r="6" fill="#2563eb"/>
+  <text x="300" y="380" font-family="Arial, sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="600">Digital Marketing</text>
+</svg>
+

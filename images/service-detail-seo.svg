@@ -1,0 +1,20 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="seoDetailGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d1fae5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a7f3d0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" fill="url(#seoDetailGrad)" rx="12"/>
+  <!-- SEO search elements -->
+  <circle cx="300" cy="200" r="80" fill="none" stroke="#10b981" stroke-width="4"/>
+  <circle cx="300" cy="200" r="50" fill="none" stroke="#10b981" stroke-width="2" opacity="0.5"/>
+  <line x1="350" y1="250" x2="400" y2="300" stroke="#10b981" stroke-width="4"/>
+  <!-- Ranking bars -->
+  <rect x="500" y="150" width="40" height="120" fill="#10b981" opacity="0.4" rx="4"/>
+  <rect x="560" y="120" width="40" height="150" fill="#10b981" opacity="0.5" rx="4"/>
+  <rect x="620" y="100" width="40" height="170" fill="#10b981" opacity="0.6" rx="4"/>
+  <rect x="680" y="80" width="40" height="190" fill="#10b981" opacity="0.7" rx="4"/>
+  <text x="450" y="400" font-family="Arial, sans-serif" font-size="24" fill="#10b981" text-anchor="middle" font-weight="600">SEO Optimization</text>
+</svg>
+

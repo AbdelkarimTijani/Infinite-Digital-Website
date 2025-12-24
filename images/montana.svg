@@ -1,0 +1,22 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#bae6fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7dd3fc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#64748b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#475569;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="900" height="500" fill="url(#mtGrad)" rx="12"/>
+  <!-- Mountains -->
+  <polygon points="0,500 200,300 400,350 600,250 800,300 900,280 900,500" fill="url(#mountainGrad)" opacity="0.6"/>
+  <polygon points="0,500 150,350 300,400 500,280 700,320 900,300 900,500" fill="url(#mountainGrad)" opacity="0.4"/>
+  <!-- Sun -->
+  <circle cx="750" cy="100" r="50" fill="#fbbf24" opacity="0.6"/>
+  <text x="450" y="450" font-family="Arial, sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="600">Kalispell, Montana</text>
+</svg>
+

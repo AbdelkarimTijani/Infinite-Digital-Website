@@ -1,0 +1,18 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gamesAboutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fde68a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gamesAboutGrad)" rx="12"/>
+  <!-- Game development elements -->
+  <rect x="200" y="150" width="150" height="100" fill="#f59e0b" opacity="0.3" rx="8"/>
+  <circle cx="275" cy="200" r="25" fill="#f59e0b" opacity="0.4"/>
+  <rect x="400" y="150" width="150" height="100" fill="#d97706" opacity="0.3" rx="8"/>
+  <polygon points="475,150 520,200 430,200" fill="#d97706" opacity="0.4"/>
+  <rect x="200" y="280" width="350" height="80" fill="#f59e0b" opacity="0.2" rx="8"/>
+  <text x="375" y="330" font-family="Arial, sans-serif" font-size="16" fill="#d97706" text-anchor="middle" font-weight="600">Game Development & Publishing</text>
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="20" fill="#d97706" text-anchor="middle" font-weight="600">Infinite Games</text>
+</svg>
+

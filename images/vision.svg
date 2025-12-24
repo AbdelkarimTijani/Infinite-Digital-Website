@@ -1,0 +1,19 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="visionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" fill="url(#visionGrad)" rx="12"/>
+  <!-- Vision/future representation -->
+  <circle cx="450" cy="200" r="100" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.3"/>
+  <circle cx="450" cy="200" r="70" fill="none" stroke="#8b5cf6" stroke-width="2" opacity="0.3"/>
+  <circle cx="450" cy="200" r="40" fill="#10b981" opacity="0.2"/>
+  <polygon points="450,100 470,150 450,180 430,150" fill="#2563eb" opacity="0.2"/>
+  <polygon points="550,200 500,220 450,200 500,180" fill="#8b5cf6" opacity="0.2"/>
+  <polygon points="450,300 430,250 450,220 470,250" fill="#10b981" opacity="0.2"/>
+  <polygon points="350,200 400,180 450,200 400,220" fill="#f59e0b" opacity="0.2"/>
+  <text x="450" y="400" font-family="Arial, sans-serif" font-size="24" fill="#64748b" text-anchor="middle" font-weight="600">Vision for the Future</text>
+</svg>
+
