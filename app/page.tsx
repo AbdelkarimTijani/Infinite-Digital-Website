@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import PortfolioSection from '@/components/PortfolioSection';
 import {
   ShieldCheck,
   Server,
@@ -299,6 +300,9 @@ export default function HomePage() {
 
         </div>
       </section>
+
+      {/* SOFTWARE DISTRIBUTION & LICENSING PORTFOLIO */}
+      <PortfolioSection />
 
       {/* METRICS & NUMERICAL DEMONSTRATION */}
       <section className="bg-slate-900 text-white py-16">

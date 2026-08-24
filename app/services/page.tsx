@@ -14,6 +14,7 @@ import {
   Globe,
   Settings
 } from 'lucide-react';
+import PortfolioSection from '@/components/PortfolioSection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -210,6 +211,9 @@ export default function ServicesPage() {
         </div>
 
       </section>
+
+      {/* SOFTWARE DISTRIBUTION & LICENSING PORTFOLIO */}
+      <PortfolioSection />
 
       {/* BANKING & AUDIT COMPLIANCE DISCLOSURE */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
