@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ShieldCheck, Menu, X, ArrowUpRight, Cpu } from 'lucide-react';
 
+import Image from 'next/image';
+
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -23,8 +25,15 @@ export default function Navbar() {
           
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center shadow-subtle group-hover:bg-brand-600 transition-colors duration-200">
-              <Cpu className="w-5.5 h-5.5 text-white" />
+            <div className="w-10 h-10 rounded-xl overflow-hidden border border-slate-200 shadow-subtle group-hover:border-brand-600 transition-colors duration-200 bg-white flex items-center justify-center">
+              <Image
+                src="/logo.jpg"
+                alt="Infinite Digital Logo"
+                width={40}
+                height={40}
+                className="w-full h-full object-cover"
+                priority
+              />
             </div>
             <div className="flex flex-col">
               <span className="font-heading text-lg font-bold text-slate-900 tracking-tight leading-none group-hover:text-brand-600 transition-colors">

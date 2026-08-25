@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import { Cpu, Mail, MapPin, Building2, ShieldCheck, ExternalLink } from 'lucide-react';
 
+import Image from 'next/image';
+
 export default function Footer() {
   return (
     <footer className="bg-slate-50 border-t border-slate-200 text-slate-600 font-sans">
@@ -11,8 +13,14 @@ export default function Footer() {
           {/* Column 1: Corporate Entity Information */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-lg bg-slate-900 text-white flex items-center justify-center">
-                <Cpu className="w-5 h-5" />
+              <div className="w-9 h-9 rounded-lg overflow-hidden border border-slate-200 shadow-subtle bg-white flex items-center justify-center">
+                <Image
+                  src="/logo.jpg"
+                  alt="Infinite Digital Logo"
+                  width={36}
+                  height={36}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <span className="font-heading text-lg font-bold text-slate-900 tracking-tight">
                 Infinite Digital LLC
