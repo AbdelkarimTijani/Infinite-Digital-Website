@@ -125,22 +125,27 @@ export default function Footer() {
 
         {/* Bottom copyright and legal disclaimer */}
         <div className="pt-8 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <div className="text-center lg:text-left">
-            © 2026 <strong className="text-slate-700">Infinite Digital LLC</strong>. Operating digital properties including{' '}
-            <a href="https://mytechsoftware.shop" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
-              mytechsoftware.shop
-            </a>
-            ,{' '}
-            <a href="https://www.mytechshop.org" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
-              mytechshop.org
-            </a>
-            , and verified on{' '}
-            <a href="https://marketplace.microsoft.com/en-us/partners/5b2d5a2b-53c3-4bbe-8a85-5befc406e896/overview" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
-              Microsoft Marketplace
-            </a>
-            .
+          <div className="text-center lg:text-left space-y-1">
+            <div>
+              © 2026 <strong className="text-slate-700">Infinite Digital LLC</strong>. Operating digital properties including{' '}
+              <a href="https://mytechsoftware.shop" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
+                mytechsoftware.shop
+              </a>
+              ,{' '}
+              <a href="https://www.mytechshop.org" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
+                mytechshop.org
+              </a>
+              , and verified on{' '}
+              <a href="https://marketplace.microsoft.com/en-us/partners/5b2d5a2b-53c3-4bbe-8a85-5befc406e896/overview" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
+                Microsoft Marketplace
+              </a>
+              .
+            </div>
+            <div className="text-[11px] text-slate-400 font-mono">
+              Paddle is our Authorized Merchant of Record for digital software licensing, SaaS subscriptions, and cloud platform services.
+            </div>
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-6 shrink-0">
             <Link href="/legal/privacy" className="hover:text-slate-800 transition-colors">Privacy Policy</Link>
             <Link href="/legal/terms" className="hover:text-slate-800 transition-colors">Terms of Service</Link>
             <Link href="/legal/refunds" className="hover:text-slate-800 transition-colors text-slate-700 font-semibold">Refund Policy</Link>

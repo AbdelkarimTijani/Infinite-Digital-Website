@@ -86,14 +86,14 @@ export default function RefundPolicyPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-xl font-bold text-slate-900 font-heading">6. How to Request a Refund</h2>
+          <h2 className="text-xl font-bold text-slate-900 font-heading">6. How to Request a Refund & Merchant Processing</h2>
           <p>
-            To initiate a refund request or service credit review, please follow these steps:
+            For online purchases processed via our Authorized Merchant of Record (Paddle):
           </p>
           <ol className="list-decimal pl-5 space-y-1.5 text-xs text-slate-700">
-            <li>Send an email to <strong>contact@infinite-digital.co</strong> with the subject line: <code>Refund Request - [Your Company Name]</code>.</li>
-            <li>Include your invoice number, billing email address, and a brief description of your request.</li>
-            <li>Our billing department will process eligible refunds within 3 to 5 business days back to the original payment method.</li>
+            <li>You may contact Paddle Buyer Support directly via your order receipt email or contact <strong>contact@infinite-digital.co</strong> with the subject line: <code>Refund Request - [Order Number]</code>.</li>
+            <li>Include your order receipt number, billing email address, and reason for refund.</li>
+            <li>Approved refunds are credited back to the original payment card or PayPal account via Paddle within 3 to 5 business days.</li>
           </ol>
         </section>
 

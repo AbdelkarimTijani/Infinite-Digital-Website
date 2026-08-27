@@ -51,14 +51,14 @@ export default function TermsPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-xl font-bold text-slate-900 font-heading">3. Billing, Invoicing & Payment Terms</h2>
+          <h2 className="text-xl font-bold text-slate-900 font-heading">3. Billing, Payment Processing & Merchant of Record</h2>
           <p>
-            All invoices issued by Infinite Digital LLC strictly correspond to executed Master Services Agreements (MSA), Statements of Work (SOW), or written service proposals.
+            All online software licensing, digital products, and SaaS subscriptions are processed securely. <strong>Paddle.com Market Limited</strong> ("Paddle") is our Authorized Merchant of Record for online orders.
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-700">
-            <li>Payments are accepted via wire transfer, ACH, and credit card / electronic bank settlement.</li>
-            <li>Invoices are due upon receipt or according to agreed Net-15 / Net-30 terms defined in client contracts.</li>
-            <li>All fees are billed in US Dollars (USD) unless explicitly noted otherwise in writing.</li>
+            <li>Paddle provides all customer service inquiries and handles order returns for online purchases.</li>
+            <li>Software license keys and digital cloud provisioning details are delivered instantly upon order confirmation.</li>
+            <li>All fees are billed in US Dollars (USD) or equivalent local currency.</li>
           </ul>
         </section>
 
