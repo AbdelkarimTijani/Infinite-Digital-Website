@@ -63,9 +63,9 @@ export default function TermsPage() {
         </section>
 
         <section className="space-y-3">
-          <h2 className="text-xl font-bold text-slate-900 font-heading">4. Service Level Agreement (SLA) & Refunds</h2>
+          <h2 className="text-xl font-bold text-slate-900 font-heading">4. Service Level Agreement (SLA), Refunds & Cancellations</h2>
           <p>
-            Infinite Digital LLC guarantees a target service availability of 99.99% for hosted infrastructure nodes. Service credits or refund requests are governed by specific SLA terms in signed client contracts.
+            Infinite Digital LLC guarantees a target service availability of 99.99% for hosted infrastructure nodes. All refund requests, subscription cancellation procedures, and SLA outage credits are governed by our dedicated <Link href="/legal/refunds" className="text-brand-600 font-semibold underline">Refund & Cancellation Policy</Link>.
           </p>
         </section>
 

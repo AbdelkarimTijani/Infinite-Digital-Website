@@ -71,24 +71,28 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link href="/about" className="hover:text-brand-600 transition-colors">
-                  Corporate Governance & Profile
+                <Link href="/pricing" className="hover:text-brand-600 transition-colors">
+                  Pricing & Service Tiers
                 </Link>
               </li>
               <li>
                 <Link href="/legal/terms" className="hover:text-brand-600 transition-colors">
-                  Terms of Service & Sales Agreements
+                  Terms of Service & Agreements
                 </Link>
               </li>
               <li>
                 <Link href="/legal/privacy" className="hover:text-brand-600 transition-colors">
-                  Privacy Policy & Data Security
+                  Privacy Policy & Security
                 </Link>
               </li>
               <li>
-                <Link href="/contact#compliance" className="hover:text-brand-600 transition-colors inline-flex items-center gap-1">
-                  <span>Merchant Compliance Portal</span>
-                  <ExternalLink className="w-3 h-3 text-slate-400" />
+                <Link href="/legal/refunds" className="hover:text-brand-600 transition-colors font-semibold text-brand-600">
+                  Refund & Cancellation Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-brand-600 transition-colors">
+                  Corporate Governance & Profile
                 </Link>
               </li>
             </ul>
@@ -139,6 +143,7 @@ export default function Footer() {
           <div className="flex items-center gap-6">
             <Link href="/legal/privacy" className="hover:text-slate-800 transition-colors">Privacy Policy</Link>
             <Link href="/legal/terms" className="hover:text-slate-800 transition-colors">Terms of Service</Link>
+            <Link href="/legal/refunds" className="hover:text-slate-800 transition-colors text-slate-700 font-semibold">Refund Policy</Link>
             <Link href="/contact" className="hover:text-slate-800 transition-colors">Corporate Audit</Link>
           </div>
         </div>

@@ -14,6 +14,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Services', href: '/services' },
     { name: 'Infrastructure', href: '/infrastructure' },
+    { name: 'Pricing', href: '/pricing' },
     { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
   ];
